@@ -21,8 +21,8 @@
 白天在别人的轮子上开车，
 晚上回家自己造轮子。
 
-目前造到了**第 7 个** ——
-前 6 个都还在用，
+目前造到了**第 8 个** ——
+前 7 个都还在用，
 **这点很反常。**
 
 </td>
@@ -33,8 +33,8 @@
 Day job: driving on other people's wheels.
 Night job: reinventing them.
 
-Seven so far,
-six still in production.
+Eight so far,
+seven still in production.
 **That's the worrying part.**
 
 </td>
@@ -51,6 +51,7 @@ six still in production.
 |:---|:---|:---|
 | **[QuickFind](https://github.com/FelixHong2026/quickfind)** | 毫秒级本地文件搜索，Ctrl+Shift+/ 唤起 | Listary 开始收费了 |
 | **[AIShotExplain](https://github.com/FelixHong2026/aishot-explain)** | 按 F9 截图，AI 解释你框住的那一块 | 读书时截图问 AI 要走四五级菜单 |
+| **[SnapAnswer](https://github.com/FelixHong2026/snapanswer)** | 按 F7 框选，离线 OCR + AI 一句话答案 | 截到字之后，还得自己再问一遍 AI |
 | 一堆没开源的小脚本 | 清理、备份、批量改名、格式转换 | 懒得点，不如写 |
 
 > 共同点：**都不是什么大工程，但都是我自己每天在用的。**
